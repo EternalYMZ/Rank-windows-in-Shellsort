@@ -1,6 +1,6 @@
 # Project S · P11 · Rank windows in Shellsort
 
-Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/blob/main/PROJECT-S.md)
+Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Project-S)
 
 For appropriate bounded read and influence sets of a fixed prefix, the conditional next-pass theorem gives a lower bound on mean inversions and comparisons. These lemmas are related to prefix structure. They do not certify the full analytical rank-window claim.
 
